@@ -1,0 +1,6 @@
+{
+  "name": "Match Masters, Roblox & Brawl Stars Reward Landing Page",
+  "description": "Claim daily boosters, coins, robux, gems, and exclusive reward packages for Match Masters, Roblox, and Brawl Stars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
